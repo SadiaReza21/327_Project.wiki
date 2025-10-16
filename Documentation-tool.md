@@ -4,11 +4,11 @@ Documentation is the process of creating written explanations and guides for sof
 
 ## Purpose of Documentation
 
-- Help users (end users or API consumers) understand how to use the software.
-- Help developers understand how the code is organized and how to extend or maintain it.
-- Preserve institutional knowledge (design decisions, constraints, known issues).
-- Onboarding: speeds newcomers up.
-- Quality & trust: good docs reduce support load and increase adoption.
+- Train users (end users or API consumers) on the software usage.
+- Assist developers in knowing the structure of the code and extending or maintaining this code.
+- Store institutional memory (design choices, constraints, known problems).
+- Onboarding: accelerates the newcomers.
+- Quality & trust: good docs save support load and promote adoption.
 
 ## Types of Documentation
 
@@ -21,7 +21,7 @@ Documentation is the process of creating written explanations and guides for sof
 
 ## Which Tool — Sphinx?
 
-Sphinx is the de-facto standard for building developer and user documentation, including API references, in Python projects. It converts plain text source files (reStructuredText or Markdown) into multiple formats like HTML, PDF, EPUB, and man pages. Sphinx is widely used and extensible through a large ecosystem of extensions. [Visit the official Sphinx Quickstart Guide](https://www.sphinx-doc.org/en/master/usage/quickstart.html).
+Sphinx is a de facto standard used in the build of developer and user documentation of Python projects, such as API references. It transforms plain text source files (reStructuredText or Markdown) into various formats such as HTML, PDF, EPUB and man pages. Sphinx has a large ecosystem of extensions, allowing it to be extended to a wide range. See the documentation at the Sphinx Quickstart Guide. [Visit the official Sphinx Quickstart Guide](https://www.sphinx-doc.org/en/master/usage/quickstart.html).
 
 ## What Sphinx Does
 
@@ -39,40 +39,20 @@ Sphinx is the de-facto standard for building developer and user documentation, i
 
 ## Why Choose Sphinx?
 
-### 1. Official & Trusted Tool
+- Official and trusted tool developed by the Python community  
+- Used by major projects like Python, NumPy, SciPy, and Django  
+- Powerful and extensible with plugins like autodoc, napoleon, and autoapi  
+- Generates multiple formats including HTML, PDF, and EPUB  
+- Supports modern Google and NumPy-style docstrings  
+- Integrates easily with FastAPI, Django REST Framework, and CI/CD pipelines  
+- Customizable themes and templates for a professional look  
+- Automatically updates from docstrings, reducing maintenance effort  
+- Ensures consistency, readability, and scalability across documentation  
 
-- Developed and maintained by the Python community.
-- Used by major projects like Python Docs, NumPy, SciPy, Pandas, and Django.
-- Regularly updated to support new Python releases and documentation standards.
-- Backed by extensive community support and proven best practices. [Learn more about Sphinx](https://en.wikipedia.org/wiki/Sphinx_(documentation_generator)).
+[Find more about Sphinx here](https://en.wikipedia.org/wiki/Sphinx_(documentation_generator))  
+[Explore Sphinx extensions](https://www.sphinx-doc.org/en/master/usage/extensions/index.html)
 
-### 2. Powerful & Extensible
-
-- Offers a rich ecosystem of extensions like autodoc, napoleon, autoapi, and openapi.
-- Fully customizable with themes, templates, and plugins.
-- Integrates easily with FastAPI, Django REST Framework, and other frameworks.
-- Supports diagrams, math equations, and syntax highlighting. [Learn more about Sphinx extensions](https://www.sphinx-doc.org/en/master/usage/extensions/index.html).
-
-### 3. Multi-Format Output
-
-- Generates documentation in HTML, PDF, EPUB, and more from the same source files.
-- Ideal for web hosting, printed manuals, or downloadable guides.
-- Offers high-quality rendering with built-in themes and customization options. [Learn more about Sphinx build](https://www.sphinx-doc.org/en/master/man/sphinx-build.html).
-
-### 4. Modern Documentation Style
-
-- Supports Google and NumPy style docstrings for consistency and readability.
-- Automatically includes Python type hints in your documentation.
-- Ensures clean, structured, and professional-looking output. [Learn more about Napoleon](https://www.sphinx-doc.org/en/master/usage/extensions/napoleon.html).
-
-### 5. Easy Maintenance & Integration
-
-- Keeps documentation close to the source code using docstrings.
-- Automatically updates when code changes (especially with autodoc or autoapi).
-- Works seamlessly with Read the Docs, GitHub Pages, or custom CI/CD pipelines.
-- Reduces documentation drift and improves long-term maintainability. [Learn more about Read the Docs integration](https://docs.readthedocs.io/en/stable/intro/getting-started-with-sphinx.html).
-
-## Installation Process — FastAPI with Sphinx Documentation
+## Installation Process — Python with Sphinx Documentation
 
 ### Method 1: Add to Project Dependencies
 
@@ -592,7 +572,7 @@ sys.path.insert(0, os.path.abspath('../../'))  # Add project root to sys.path
 # -- Project information -----------------------------------------------------
 
 project = 'My FastAPI Project'
-author = 'Your Name'
+author = 'Yasmin'
 release = '1.0'
 
 # -- General configuration ---------------------------------------------------
@@ -698,19 +678,5 @@ make html
 - Make sure browser JavaScript is enabled.
 - Check browser console for JS errors.
 
-## Why Sphinx / Why Not Sphinx
 
-### Why Sphinx?
 
-- Python-native and widely used (Python, NumPy, Django, FastAPI).
-- Supports Google & NumPy docstrings, type hints, and autodoc.
-- Generates multiple formats: HTML, PDF, EPUB.
-- Extensible with themes, autoapi, OpenAPI, and Redoc.
-- Keeps documentation close to code; reduces drift.
-
-### Why Not Sphinx?
-
-- Steeper learning curve for beginners.
-- Requires Python knowledge and docstring discipline.
-- Manual styling customization can be tricky.
-- Large projects may require additional setup for extensions.
