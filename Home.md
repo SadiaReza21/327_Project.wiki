@@ -1,1 +1,1 @@
-Welcome to the 327_Project wiki!
+Welcome to the CSE327_Project wiki!
