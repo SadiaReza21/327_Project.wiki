@@ -19,10 +19,12 @@
 - Research on coding standards and come up with at least one.
 - About documentation tools, at least one is suggested.
 
+
+
 | **Actions** | **Allocated Team Members** | **Deadline** |
 |--------------|-----------------------------|--------------|
 | Research Coding Standard | FP, TM, SR | 13/10/2025 |
 | Documentation Tool | YSE, FAR | 13/10/2025 |
 
 
-
+<img width="1414" height="2000" alt="Bazar Kori Meeting Minutes - 1" src="https://github.com/user-attachments/assets/06900832-a3d2-4fa7-9d61-e92abca1edbb" />
