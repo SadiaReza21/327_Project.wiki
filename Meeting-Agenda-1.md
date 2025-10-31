@@ -17,4 +17,4 @@
 - Assign one or two members to research documentation tools. They should identify one or two tools (with a brief summary of their usage, advantages, and disadvantages) for source code–level documentation.
 
 
-<img width="1545" height="2000" alt="Bazar Kori Meeting Agenda - 1" src="https://github.com/user-attachments/assets/e4a9bc6b-0b59-478a-bc81-455d5fa2cf25" />
+<img width="650" height="900" alt="Bazar Kori Meeting Agenda - 1" src="https://github.com/user-attachments/assets/e4a9bc6b-0b59-478a-bc81-455d5fa2cf25" />
