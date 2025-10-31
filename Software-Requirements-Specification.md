@@ -350,48 +350,54 @@ The system is designed under the following assumptions:
 
 ## 3.1 Functional Requirements
 
-### 3.1.1 Buyer Authentication and Account Management
-As a buyer, I want to be able to create a new account if I do not have any existing accounts.  
-While creating an account, I want the system to take my name, phone number, and email address.  
-The system must validate the email address format and enforce password rules.  
-The system shall allow login with email and password.  
-I also want to update my personal details such as name, phone number, address, etc.
+### 3.1.1 Buyer Signup and Login
+As a buyer, I want to be able to create a new account and want the system to take my name, phone number, and email address. The system must validate the email address format and enforce password rules.
+The system shall allow login with email and password. 
+
 
 #### Success
-- The buyer enters all the required fields correctly.  
-- The system validates the format and password strength successfully.  
-- A new buyer account is created and stored in the database.  
-- The system shows a success message: **“Account created successfully!”**  
-- For login, after entering the email address and password, the system verifies the credentials successfully.  
-- Upon the buyer updating the profile, the system saves changes to the database and shows a message such as **“Profile updated successfully!”**
+- The buyer enters all the required fields correctly and validates the format and password strength.
+- A new buyer account is created and stored in the database.
+- The system should show a success message: “Account created successfully!”.
+- For login, after entering the email address and password, the system verifies the credentials successfully.
+
 
 #### Failure
-**While creating the account:**
+ While creating the account:
 - One or more required fields are left blank.  
 - Invalid email format → *“Enter a valid email address.”*  
 - Password does not meet requirements → *“Password must contain at least 8 characters and a special symbol.”*  
 - Email already exists in the database → *“Email already registered. Please log in.”*
 
-**While logging in:**
+ While logging in:
 - Invalid email or password → *“Incorrect email or password.”*  
 - Empty fields → *“Email and password are required.”*
 
 ---
 
 ### 3.1.2 System Administrator Login
-As a seller/admin, I want to be able to log in to the system using credentials provided by the authority, which are stored in the database, so that I can securely access my admin dashboard and manage store operations.
+As an admin, I want to be able to log in to the system using credentials provided by the authority, which are stored in the database, so that I can securely access my admin dashboard and manage store operations.
 
 #### Success
-- Seller enters a valid email/username and password provided by the system authority.  
+- Admin enters a valid email/username and password provided by the system authority.  
 - System verifies credentials from the database successfully and displays **“Login successful. Welcome back!”**
 
 #### Failure
-- Seller enters incorrect credentials → *“Invalid username or password.”*  
+- Admin enters incorrect credentials → *“Invalid username or password.”*  
 - If the entered credentials do not exist in the database → *“Unauthorized access. Contact the system administrator.”*
 
 ---
+### 3.1.3 Profile Management of Buyer
+ As a buyer, I want to update my personal details such as name, phone number, address, etc, and also want to be able to delete the account.
+#### Success
+- Upon the buyer updating the profile, the system saves changes to the database and shows a message such as “Profile updated successfully!”. 
+- After clicking on the “Delete”, the system should remove the details from the database. 
+#### Failure:
+- If any entered inputs are invalid in format, then the system will show “Invalid Format!”. 
 
-### 3.1.3 Product Listing
+---
+
+### 3.1.4 Product Listing
 As a seller/admin, I want to add new product details such as name, category, description, price, quantity, and images, and upload them to the system so that the products appear in the store and can be searched and viewed by buyers.
 
 #### Success
@@ -405,7 +411,7 @@ As a seller/admin, I want to add new product details such as name, category, des
 
 ---
 
-### 3.1.4 Update and Delete Product Details
+### 3.1.5 Update and Delete Product Details
 As a seller, I want to update the information of my published products at any time.  
 I also want to remove an existing product from the system.
 
@@ -421,7 +427,7 @@ I also want to remove an existing product from the system.
   the changes do not occur, and the system alerts the users with the reason for failure.
 
 ---
-### 3.1.5 Search and Filter Products
+### 3.1.6 Search and Filter Products
 As a buyer, I want to view all products available in the system, search for a specific product by name or parts of the name, and also filter the items by category, price range, etc., to easily find what I need.  
 I want to access all these features without creating a user account to know if my desired product is available.
 
@@ -435,7 +441,7 @@ I want to access all these features without creating a user account to know if m
 
 ---
 
-### 3.1.6 Add Product to Shopping Cart and Checkout (Buyer)
+### 3.1.7 Add Product to Shopping Cart and Checkout (Buyer)
 As a buyer, I want to add my desired products to the cart, recheck, filter, and then proceed for checkout.  
 I want to complete purchasing all the products in one transaction.
 
@@ -457,7 +463,7 @@ I want to complete purchasing all the products in one transaction.
 
 ---
 
-### 3.1.7 Order Placement and Cancellation
+### 3.1.8 Order Placement and Cancellation
 Users can place orders for the desired products that have already been added to the shopping cart.  
 Buyers can also cancel their orders within a reasonable period — before the order is shipped for delivery.
 
@@ -477,7 +483,7 @@ Buyers can also cancel their orders within a reasonable period — before the or
 
 ---
 
-### 3.1.8 Manage Product Inventory (Seller)
+### 3.1. Manage Product Inventory (Seller)
 As a seller, I want to manage my product inventory efficiently so that I can keep track of stock levels, update product details, and ensure accurate availability for buyers.
 
 #### Success
@@ -498,7 +504,7 @@ As a seller, I want to manage my product inventory efficiently so that I can kee
 
 ---
 
-### 3.1.9 Notification System
+### 3.1. Notification System
 The notification system ensures that each user type receives relevant alerts and messages about their responsibilities, actions, and system events.  
 Notifications can be delivered via in-app messages, email, or push notifications.
 
@@ -524,7 +530,7 @@ Notifications can be delivered via in-app messages, email, or push notifications
 - If the system cannot connect to the email or SMS gateway, external alerts will be postponed until the service is restored.
 
 ---
-### 3.1.10 Feedback/Rating System (Buyers and Sellers)
+### 3.1. Feedback/Rating System (Buyers and Sellers)
 The system allows buyers to submit responses for purchased items by providing ratings and feedback, and enables sellers (administrators) to view, interpret, and adjust product quality based on the feedback received. This ensures improved customer satisfaction, transparency, and platform reliability.
 
 #### Success
