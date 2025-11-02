@@ -490,7 +490,7 @@ As a seller, I want to manage my product inventory efficiently so that I can kee
 
 ---
 
-### 3.1. Feedback/Rating System (Buyers and Sellers)
+### 3.1.10 Feedback/Rating System (Buyers and Sellers)
 The system allows buyers to submit responses for purchased items by providing ratings and feedback, and enables sellers (administrators) to view, interpret, and adjust product quality based on the feedback received. This ensures improved customer satisfaction, transparency, and platform reliability.
 
 #### Success
