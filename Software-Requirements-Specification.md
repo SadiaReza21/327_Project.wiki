@@ -469,7 +469,7 @@ Buyers can also cancel their orders within a reasonable period — before the or
 
 ---
 
-### 3.1. Manage Product Inventory (Seller)
+### 3.1.9 Manage Product Inventory (Seller)
 As a seller, I want to manage my product inventory efficiently so that I can keep track of stock levels, update product details, and ensure accurate availability for buyers.
 
 #### Success
@@ -490,32 +490,6 @@ As a seller, I want to manage my product inventory efficiently so that I can kee
 
 ---
 
-### 3.1. Notification System
-The notification system ensures that each user type receives relevant alerts and messages about their responsibilities, actions, and system events.  
-Notifications can be delivered via in-app messages, email, or push notifications.
-
-#### Success
-**As a buyer, I want to receive notifications when:**
-- My order is placed successfully: *“Your order #123 has been confirmed.”*  
-- My order is delivered: *“Your order #123 has been delivered.”*  
-- My order is canceled or returned: *“Your order #123 has been canceled/returned.”*  
-- A product in my wishlist is back in stock or discounted: *“Your wishlist item ‘Fresh Apples’ is now available.”*
-
-**As a system administrator, I want to receive notifications when:**
-- Stock levels are low: *“The stock for ‘Bananas’ is below threshold.”*  
-- Products are successfully added, updated, or deleted.  
-- A new order is placed: *“New order #456 has been received.”*  
-- Orders are delayed or returned.  
-- A customer submits feedback or a complaint.  
-- Reports are generated or analytics require attention.
-
-#### Failure
-- If the network is unstable, notifications may be delayed or not sent on time.  
-- If a user’s notification settings are disabled, they will not receive updates.  
-- If the server is under maintenance, real-time notifications might not be delivered.  
-- If the system cannot connect to the email or SMS gateway, external alerts will be postponed until the service is restored.
-
----
 ### 3.1. Feedback/Rating System (Buyers and Sellers)
 The system allows buyers to submit responses for purchased items by providing ratings and feedback, and enables sellers (administrators) to view, interpret, and adjust product quality based on the feedback received. This ensures improved customer satisfaction, transparency, and platform reliability.
 
@@ -558,54 +532,6 @@ The system allows buyers to submit responses for purchased items by providing ra
 
 **Scenario 2: Viewing Feedback and Ratings**  
 - Given any user visits a product page, when they scroll to the feedback section, they can view all available ratings, comments, and the product’s average score.
-
----
-
-### 3.1.11 Live Chat
-
-#### Buyer Perspective
-As a buyer, I want to engage in live chat with customer support so that I can get quick assistance for my orders, payments, or product inquiries.
-
-**Scenario 1: Initiating Live Chat**  
-- **Given:** I am logged in as a buyer.  
-- **When:** I open the support section.  
-- **Then:** I see an option to start a live chat with customer support.
-
-**Scenario 2: Real-Time Messaging**  
-- **Given:** The chat session is active.  
-- **When:** I send or receive a message.  
-- **Then:** Messages appear instantly for both sides, and I get notified of new replies.
-
-**Scenario 3: Ending Chat Session**  
-- **Given:** My issue is resolved.  
-- **When:** I choose to end the chat.  
-- **Then:** I can close the chat window and return to the main page.
-
----
-
-#### System Administrator Perspective
-As a system administrator, I want to manage live chat requests from buyers so that I can assist them efficiently and maintain service quality.
-
-**Scenario 1: Receiving Chat Requests**  
-- **Given:** A buyer initiates a chat.  
-- **When:** The request appears in my dashboard.  
-- **Then:** I can view the buyer’s name, issue details, and accept the chat session.
-
-**Scenario 2: Responding to Messages**  
-- **Given:** The chat is active.  
-- **When:** I reply to the buyer.  
-- **Then:** Messages are delivered instantly and update in real time.
-
-**Scenario 3: Closing the Conversation**  
-- **Given:** The conversation is complete.  
-- **When:** I end the chat session.  
-- **Then:** The system logs the conversation and marks the issue as resolved.
-
-#### Failure
-- If the network connection is unstable, messages may be delayed or fail to send.  
-- If notifications are disabled for either party, new messages may go unnoticed.  
-- If the server is under maintenance, live chat sessions may be temporarily unavailable.  
-- If the buyer’s account is invalid or deleted, the chat cannot be initiated.
 
 ---
 ## 3.2 Non-Functional Requirements
