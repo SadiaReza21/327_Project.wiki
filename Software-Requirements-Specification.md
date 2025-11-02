@@ -268,25 +268,11 @@ Our grocery shopping system consists of two major classes: **the Buyer class** a
 ### 2.3.6 Network Requirements
 - Minimum **5 Mbps** internet connection  
 - Support for Ethernet and Wi-Fi  
-- SSL/TLS for secure transmission  
 
 ### 2.3.7 Security Considerations
-- TLS/SSL encryption for all data transmission  
 - Compatibility with standard firewalls  
 - Secure authentication and authorization  
 - Regular security patches and updates  
-
-### 2.3.8 Cloud and Server Environment
-- **Hosting:** AWS, Google Cloud, or Azure  
-- **Minimum Server Specs:**  
-  - 4-core CPU, 16GB RAM, 500GB SSD  
-  - Load balancing for high traffic  
-- **Features:**  
-  - Containerization (Docker/Kubernetes)  
-  - Auto-scaling  
-  - Secure environment with firewalls  
-  - Logging and performance monitoring  
-  - Maintenance during off-peak hours  
 
 ---
 
