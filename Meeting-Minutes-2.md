@@ -20,3 +20,5 @@
 |SRS- Introduction| YSE, FAR| 19/10/2025 |
 |SRS-  Overall Description| FP, TM, SR| 19/10/2025 |
 |SRS- Functional Requirements| FP, TM, SR, YSE, FAR| 20/10/2025|
+
+<img width="650" height="900" alt="Meeting Minutes 2" src="https://github.com/user-attachments/assets/8a7eac6b-15b7-408d-80f4-c9df84ec6c3f" />
