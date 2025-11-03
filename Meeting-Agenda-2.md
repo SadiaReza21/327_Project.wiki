@@ -1,4 +1,4 @@
-#### Date/Location: October 16, 2025, at 9:00 PM on Discord
+#### Date/Location: October 19, 2025, at 9:00 PM on Discord
  
 ## Information Updates / Reminders
 - We will be working on a Grocery Shopping web application named “Bazar Kori”.
