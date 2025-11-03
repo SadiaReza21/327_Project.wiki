@@ -1,4 +1,4 @@
-**Date/Location:** 16-10-2025, Discord<br>
+**Date/Location:** 19-10-2025, Discord<br>
 **Attendees:** Fariha Tasnim Pragga [FP], Talha Muammar [TM], Must.Yasmin Sultana Emu [YSE], Sadia Reza [SR], Fabliha Anbar Riadh [FAR] <br>
 **Start Time:** 9:00 PM <br>
 **End Time:** 9:42 PM <br>
@@ -21,4 +21,7 @@
 |SRS-  Overall Description| FP, TM, SR| 19/10/2025 |
 |SRS- Functional Requirements| FP, TM, SR, YSE, FAR| 20/10/2025|
 
-<img width="650" height="900" alt="Meeting Minutes 2" src="https://github.com/user-attachments/assets/8a7eac6b-15b7-408d-80f4-c9df84ec6c3f" />
+
+<img width="650" height="900" alt="Meeting Minutes 2" src="https://github.com/user-attachments/assets/ba390dbe-12de-48b5-be2e-cec169f7fdf4" />
+
+
