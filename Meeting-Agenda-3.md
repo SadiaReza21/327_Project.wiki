@@ -16,3 +16,6 @@
 - Discussion on who will be responsible for each of the 4 parts of the SDS document.
 - Discussion on editing the SRS document as per our faculty’s feedback.
 
+
+
+<img width="650" height="900" alt="Meeting Agenda 3" src="https://github.com/user-attachments/assets/e412f731-96e5-4c36-a52d-0248ac191942" />
