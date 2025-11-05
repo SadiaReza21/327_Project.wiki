@@ -1,1 +1,1 @@
-Welcome to the CSE327_Project wiki!
+## Bajar Kori is a smart grocery shopping application that will help to make shopping straightforward and easy. It provides a convenient way of browsing, comparing and ordering groceries in local stores in a single place. Being convenient, transparent, and efficient in each order, Bajar Kori also guarantees busyness and smartness of busy people and smart shoppers, with an option of purchasing some ready-made products at local restaurants.
