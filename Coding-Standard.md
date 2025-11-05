@@ -39,23 +39,22 @@ Package and module names should be all lowercase letters. Using underscores is d
   import utilities
   ```
 ### Method/Function
-Method and function names should be lowercase letters and with underscores for multiple words. But all names should start with ‘fun_’ to differentiate between variable names and function names. 
-For boolean functions, the name should start with ‘is/has’.
+Method and function names should be lowercase letters with underscores for multiple words.  
+For boolean functions, the name should start with `is_` or `has_`.
 
 - Examples:
   ```python
-  def fun_get_name():
+  def get_name():
       pass
 
-  def fun_read_file():
+  def read_file():
       pass
 
-  def fun_is_valid():
+  def is_valid():
       return True
 
-  def fun_has_items():
+  def has_items():
       return False
-  ```
 
 ### Exception
 Exception classes’ names will be all lowercase with underscores for multiple words, but to differentiate from normal classes, a suffix ‘Error’ should be added.
