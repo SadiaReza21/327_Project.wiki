@@ -190,33 +190,57 @@
 
 ---
 
-## $$\text{9. Order Product/Checkout}$$
-**Actor:** Buyer  
-**Scenario:**  
-1. Buyer adds products to cart.  
-2. Buyer reviews cart and clicks Proceed to Checkout.  
-3. Confirms shipping address, contact, payment method.  
-4. Selects payment option.  
-5. System validates all required fields.  
-6. Buyer confirms order.  
-7. System generates order ID, saves to database, updates stock.  
-8. Displays “Order placed successfully!” with estimated delivery.  
-9. Buyer receives confirmation notification/email.  
+## $$\text{9.Add Product to Shopping Cart and Checkout}$$
+**Actor:** Buyer
 
-**Exception:**  
-- Empty cart: “Your cart is empty.”  
-- Missing required fields: “Please fill all required fields.”  
-- Payment failure: “Payment failed. Please try again.”  
-- Database failure: “Order could not be processed.”  
 
-**Preconditions:**  
-- Buyer logged in.  
-- Cart has at least one product.  
-- System connected to product/order databases.  
+## **Scenario:**
 
-**Postconditions:**  
-- **Success:** Order stored, inventory updated, confirmation sent.  
-- **Failure:** No order created, buyer remains on checkout.  
+1. The buyer selects a product from either the product listing page or the product details page.
+2. The system displays product information including availability, price, and quantity options.
+3. The buyer clicks **“Add to Cart”**, and the system instantly adds the selected product to the cart.
+4. The buyer may modify the cart by updating product quantities, removing items, or applying filters to refine selections.
+5. The buyer proceeds to the **Checkout** page where the system displays:
+
+   * complete order summary
+   * product list
+   * shipping charges
+   * discount details
+   * final payable amount
+   * available payment options
+6. The buyer selects a payment option and confirms the order.
+7. The system processes the transaction, confirms the order, sends an email/SMS confirmation, and stores the order information in the database for future viewing in order history.
+
+
+## **Exception:**
+
+* **Server error:** Displays “Something went wrong. Please try again.”
+* **Out-of-stock product:** Shows “Stock Out” or “Item currently unavailable.”
+* **Empty cart at checkout:** Displays “Your cart is empty.”
+* **Payment gateway failure / timeout:** Shows an appropriate payment error and cancels the process.
+* **Network interruption:** Unsaved cart items may be lost.
+
+
+## **Preconditions:**
+
+* Buyer must be logged in.
+* Products must exist in the system with stock availability.
+* Database and server must be operational.
+* Stable internet connection.
+
+## **Postconditions:**
+
+**Success:**
+
+* Items successfully added to cart.
+* Order is placed and stored in the database.
+* Buyer receives SMS/email confirmation.
+
+**Failure:**
+
+* No order is created.
+* System displays relevant error messages; cart remains unchanged.
+
 
 ---
 
