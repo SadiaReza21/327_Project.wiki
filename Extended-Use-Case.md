@@ -194,7 +194,7 @@
 **Actor:** Buyer
 
 
-## **Scenario:**
+**Scenario:**
 
 1. The buyer selects a product from either the product listing page or the product details page.
 2. The system displays product information including availability, price, and quantity options.
@@ -212,7 +212,7 @@
 7. The system processes the transaction, confirms the order, sends an email/SMS confirmation, and stores the order information in the database for future viewing in order history.
 
 
-## **Exception:**
+**Exception:**
 
 * **Server error:** Displays “Something went wrong. Please try again.”
 * **Out-of-stock product:** Shows “Stock Out” or “Item currently unavailable.”
@@ -221,22 +221,22 @@
 * **Network interruption:** Unsaved cart items may be lost.
 
 
-## **Preconditions:**
+**Preconditions:**
 
 * Buyer must be logged in.
 * Products must exist in the system with stock availability.
 * Database and server must be operational.
 * Stable internet connection.
 
-## **Postconditions:**
+**Postconditions:**
 
-**Success:**
+***Success:***
 
 * Items successfully added to cart.
 * Order is placed and stored in the database.
 * Buyer receives SMS/email confirmation.
 
-**Failure:**
+***Failure:***
 
 * No order is created.
 * System displays relevant error messages; cart remains unchanged.
