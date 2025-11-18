@@ -488,50 +488,7 @@ As a seller, I want to manage my product inventory efficiently so that I can kee
 
 ---
 
-### 3.1.10 Feedback/Rating System (Buyers and Sellers)
-The system allows buyers to submit responses for purchased items by providing ratings and feedback, and enables sellers (administrators) to view, interpret, and adjust product quality based on the feedback received. This ensures improved customer satisfaction, transparency, and platform reliability.
 
-#### Success
-- Customers can rate products on a **1–5 star scale** and leave a text comment about their experience.  
-- Feedback is automatically linked to verified purchases.  
-- All feedback is accessible to sellers via a dashboard for analyzing ratings, comments, and trends.  
-- After submission, feedback and ratings appear under product details for all users.  
-- The system verifies that the buyer is a legitimate customer.  
-- Feedback is stored and displayed under the relevant product.  
-- The average rating of products is automatically updated.  
-- Sellers can view summarized reports and analytics in their admin dashboard.
-
-#### Failure
-- If the user is not logged in → *“Please log in to give feedback.”*  
-- If the user has not purchased the product → *“Only verified buyers can rate this product.”*  
-- If the rating submission fails due to network issues → *“Failed to submit feedback. Please try again later.”*  
-- If the seller analytics data fails to load → *“Feedback data unavailable. Please refresh or try again later.”*
-
-#### Inputs
-- Order ID (verified orders)  
-- Rating value (1–5 stars)  
-- Comment text (optional)
-
-#### Outputs
-- Product ratings and reviews displayed below the product.  
-- Seller analytics summarizing product averages and sentiment trends.
-
-#### Preconditions
-- Customer must be signed in to an authenticated account.  
-- Customer must have purchased the product prior to giving feedback.
-
-#### Postconditions
-- Ratings and feedback are stored in the database and displayed under the respective product.  
-- Seller feedback can be analyzed via the dashboard to improve product quality and business insights.
-
-#### Acceptance Criteria
-**Scenario 1: Successful Feedback Submission**  
-- Given that the buyer has purchased the product and is logged in, when the buyer submits a rating and comment on the product page, the system stores the feedback, displays it under the product, and updates the product’s average rating.
-
-**Scenario 2: Viewing Feedback and Ratings**  
-- Given any user visits a product page, when they scroll to the feedback section, they can view all available ratings, comments, and the product’s average score.
-
----
 ## 3.2 Non-Functional Requirements
 
 ### 3.2.1 Performance Requirements
