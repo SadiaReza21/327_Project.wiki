@@ -413,7 +413,26 @@ I also want to remove an existing product from the system.
   the changes do not occur, and the system alerts the users with the reason for failure.
 
 ---
-### 3.1.6 Search and Filter Products
+
+### 3.1.6 Display Products on Home Page
+As a buyer, I want the home page to display products clearly and accurately so that I can browse items easily and access product details quickly.
+
+#### Success
+- The system fetches products from the database when the buyer opens the home page.
+- Products are displayed with their **name**, **price**, **image**, and **category**.
+- Only products with complete and valid information are displayed.
+- The buyer can click any product to view its detailed information.
+- The product list updates dynamically whenever new items are added or changed by sellers.
+
+#### Failure
+
+- If a product has missing required information, the system excludes it from the display.
+- If a category has no products, the system shows: **No products available.**
+- If the system fails to fetch product data due to server or network issues, it displays: **Unable to load products. Please try again later.**
+
+---
+
+### 3.1.7 Search and Filter Products
 As a buyer, I want to view all products available in the system, search for a specific product by name or parts of the name, and also filter the items by category, price range, etc., to easily find what I need.  
 I want to access all these features without creating a user account to know if my desired product is available.
 
@@ -427,7 +446,7 @@ I want to access all these features without creating a user account to know if m
 
 ---
 
-### 3.1.7 Add Product to Shopping Cart and Checkout (Buyer)
+### 3.1.8 Add Product to Shopping Cart and Checkout (Buyer)
 As a buyer, I want to add my desired products to the cart, recheck, filter, and then proceed for checkout.  
 I want to complete purchasing all the products in one transaction.
 
@@ -449,7 +468,7 @@ I want to complete purchasing all the products in one transaction.
 
 ---
 
-### 3.1.8 Order Placement and Cancellation
+### 3.1.9 Order Placement and Cancellation
 Users can place orders for the desired products that have already been added to the shopping cart.  
 Buyers can also cancel their orders within a reasonable period — before the order is shipped for delivery.
 
@@ -469,7 +488,7 @@ Buyers can also cancel their orders within a reasonable period — before the or
 
 ---
 
-### 3.1.9 Manage Product Inventory (Seller)
+### 3.1.10 Manage Product Inventory (Seller)
 As a seller, I want to manage my product inventory efficiently so that I can keep track of stock levels, update product details, and ensure accurate availability for buyers.
 
 #### Success
