@@ -502,8 +502,6 @@ As a seller, I want to manage my product inventory efficiently so that I can kee
 #### Failure
 - If required product information is missing, the system alerts the seller to fill in the mandatory fields before saving.  
 - If the uploaded image does not meet file size, format, or naming rules, the system notifies the seller.  
-- If a seller tries to update or delete a product with active orders, the system shows:  
-  **“Cannot delete/update product.”**
 
 ---
 
