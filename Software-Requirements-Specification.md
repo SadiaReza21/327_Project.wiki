@@ -289,28 +289,12 @@ Our grocery shopping system consists of two major classes: **the Buyer class** a
 - Performance and security testing phases.  
 - Launch planning based on market seasons.  
 
-### 2.4.3 Budget Constraints
-- Funds for hosting, databases, and infrastructure.  
-- Fees for payment gateways and third-party APIs.  
-- Mobile app development and maintenance costs.  
-- Marketing and promotional expenses.  
-
-### 2.4.4 Regulatory and Compliance Constraints
-- Must comply with **local e-commerce and data protection laws**.  
-- Must follow **consumer protection laws** (returns/refunds).  
-- Age restrictions on certain regulated products.  
-
-### 2.4.5 Resource Constraints
-- Availability of skilled developers and cloud engineers.  
-- Limited QA/testing workforce.  
-- Need for customer support and logistics staff.  
-
-### 2.4.6 Operational Constraints
+### 2.4.3 Operational Constraints
 - Requires stable internet connectivity for real-time updates.  
 - Delivery limitations in remote regions.  
 - Stock limitations based on supplier inventory.  
 
-### 2.4.7 Security Constraints
+### 2.4.4 Security Constraints
 - Maintain secure handling of user and payment data.  
 - Role-based access control to prevent unauthorized actions.  
 - Encryption standards must meet industry best practices.  
@@ -336,9 +320,11 @@ The system is designed under the following assumptions:
 
 ## 3.1 Functional Requirements
 
-### 3.1.1 Buyer Signup and Login
+### 3.1.1 Buyer Signup and Login And System Administrator Login
 As a buyer, I want to be able to create a new account and want the system to take my name, phone number, and email address. The system must validate the email address format and enforce password rules.
 The system shall allow login with email and password. 
+
+As an admin, I want to be able to log in to the system using credentials provided by the authority, which are stored in the database, so that I can securely access my admin dashboard and manage store operations.
 
 
 #### Success
@@ -347,6 +333,8 @@ The system shall allow login with email and password.
 - The system should show a success message: “Account created successfully!”.
 - For login, after entering the email address and password, the system verifies the credentials successfully.
 
+- Admin enters a valid email/username and password provided by the system authority.  
+- System verifies credentials from the database successfully and displays **“Login successful. Welcome back!”**
 
 #### Failure
  While creating the account:
@@ -359,21 +347,13 @@ The system shall allow login with email and password.
 - Invalid email or password → *“Incorrect email or password.”*  
 - Empty fields → *“Email and password are required.”*
 
----
-
-### 3.1.2 System Administrator Login
-As an admin, I want to be able to log in to the system using credentials provided by the authority, which are stored in the database, so that I can securely access my admin dashboard and manage store operations.
-
-#### Success
-- Admin enters a valid email/username and password provided by the system authority.  
-- System verifies credentials from the database successfully and displays **“Login successful. Welcome back!”**
-
-#### Failure
 - Admin enters incorrect credentials → *“Invalid username or password.”*  
 - If the entered credentials do not exist in the database → *“Unauthorized access. Contact the system administrator.”*
 
 ---
-### 3.1.3 Profile Management of Buyer
+
+
+### 3.1.2 Profile Management of Buyer
  As a buyer, I want to update my personal details such as name, phone number, address, etc, and also want to be able to delete the account.
 #### Success
 - Upon the buyer updating the profile, the system saves changes to the database and shows a message such as “Profile updated successfully!”. 
@@ -383,7 +363,7 @@ As an admin, I want to be able to log in to the system using credentials provide
 
 ---
 
-### 3.1.4 Product Listing
+### 3.1.3 Product Listing
 As a seller/admin, I want to add new product details such as name, category, description, price, quantity, and images, and upload them to the system so that the products appear in the store and can be searched and viewed by buyers.
 
 #### Success
@@ -397,7 +377,7 @@ As a seller/admin, I want to add new product details such as name, category, des
 
 ---
 
-### 3.1.5 Update and Delete Product Details
+### 3.1.4 Update and Delete Product Details
 As a seller, I want to update the information of my published products at any time.  
 I also want to remove an existing product from the system.
 
@@ -414,7 +394,7 @@ I also want to remove an existing product from the system.
 
 ---
 
-### 3.1.6 Display Products on Home Page
+### 3.1.5 Display Products on Home Page
 As a buyer, I want the home page to display products clearly and accurately so that I can browse items easily and access product details quickly.
 
 #### Success
@@ -432,7 +412,7 @@ As a buyer, I want the home page to display products clearly and accurately so t
 
 ---
 
-### 3.1.7 Search Products by name and category
+### 3.1.6 Search Products by name and category
 As a buyer, I want to view all products available in the system, search for a specific product by name or parts of the name by category, price range, etc., to easily find what I need.  
 I want to access all these features without creating a user account to know if my desired product is available.
 
@@ -446,7 +426,7 @@ I want to access all these features without creating a user account to know if m
 
 ---
 
-### 3.1.8 Filter Products
+### 3.1.7 Filter Products
 As a buyer, I want to filter the items by category, price range, etc., to find what I need easily.  
 
 #### Success
@@ -458,7 +438,7 @@ As a buyer, I want to filter the items by category, price range, etc., to find w
 - If fetching product information from the database fails, the system displays an error message.
 ---
 
-### 3.1.8 Add Product to Shopping Cart and Checkout (Buyer)
+### 3.1.8 Add Product to Shopping Cart 
 As a buyer, I want to add my desired products to the cart, recheck, filter, and then proceed for checkout.  
 I want to complete purchasing all the products in one transaction.
 
@@ -481,7 +461,12 @@ I want to complete purchasing all the products in one transaction.
 
 
 ---
+### 3.1.9 Checkout (Buyer)
 
+
+
+
+---
 ### 3.1.10 Manage Product Inventory (Seller)
 As a seller, I want to manage my product inventory efficiently so that I can keep track of stock levels, update product details, and ensure accurate availability for buyers.
 
