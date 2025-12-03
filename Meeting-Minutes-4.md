@@ -6,6 +6,7 @@
 ##  Decisions:
 - The Implementation part is divided into 5 parts, and each member is assigned 2 features. 
 - The deadline for each task was also decided.
+- For database, mySQL has been selected. 
  
 
 ##  Actions: 
