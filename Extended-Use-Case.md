@@ -188,34 +188,22 @@ For Admin,
 
 ---
 
-## $$\text{8.Add Product to Shopping Cart and Checkout}$$
+## $$\text{8. Add Product to Shopping Cart}$$
 **Actor:** Buyer
 
 
 **Scenario:**
 
 1. The buyer selects a product from either the product listing page or the product details page.
-2. The system displays product information including availability, price, and quantity options.
+2. The system displays product information, including availability, price, and quantity options.
 3. The buyer clicks **“Add to Cart”**, and the system instantly adds the selected product to the cart.
 4. The buyer may modify the cart by updating product quantities, removing items, or applying filters to refine selections.
-5. The buyer proceeds to the **Checkout** page where the system displays:
-
-   * complete order summary
-   * product list
-   * shipping charges
-   * discount details
-   * final payable amount
-   * available payment options
-6. The buyer selects a payment option and confirms the order.
-7. The system processes the transaction, confirms the order, sends an email/SMS confirmation, and stores the order information in the database for future viewing in order history.
 
 
 **Exception:**
 
 * **Server error:** Displays “Something went wrong. Please try again.”
 * **Out-of-stock product:** Shows “Stock Out” or “Item currently unavailable.”
-* **Empty cart at checkout:** Displays “Your cart is empty.”
-* **Payment gateway failure / timeout:** Shows an appropriate payment error and cancels the process.
 * **Network interruption:** Unsaved cart items may be lost.
 
 
@@ -227,10 +215,67 @@ For Admin,
 * Stable internet connection.
 
 **Postconditions:**
+* The selected product is successfully added to the buyer's shopping cart.
+* The system updates the cart to reflect the new item quantity and total price.
+* The system validates that stock exists for the selected product.
+* The updated cart is saved to the buyer’s account.
+* If the product was already in the cart, its quantity is incremented.
+* The user can proceed to checkout or continue shopping.
 
 ***Success:***
 
 * Items successfully added to cart.
+
+***Failure:***
+
+* No order is created.
+* System displays relevant error messages; cart remains unchanged.
+
+---
+
+## $$\text{9. Checkout}$$
+**Actor:** Buyer
+
+
+**Scenario:**
+
+1. The buyer proceeds to the **Checkout** page, where the system displays:
+   * complete order summary
+   * product list
+   * shipping charges
+   * discount details
+   * final payable amount
+   * available payment options
+2. The buyer selects a payment option and confirms the order.
+3. The system processes the transaction, confirms the order, sends an email/SMS confirmation, and stores the order information in the database for future viewing in the order history.
+
+
+**Exception:**
+
+* **Server error:** Displays “Something went wrong. Please try again.”
+* **Empty cart at checkout:** Displays “Your cart is empty.”
+* **Payment gateway failure/timeout:** Shows an appropriate payment error and cancels the process.
+* **Network interruption:** Unsaved cart items may be lost.
+
+
+**Preconditions:**
+
+* Buyer must be logged in.
+* Database and server must be operational.
+* Stable internet connection.
+
+**Postconditions:**
+* The order is successfully created and saved in the system.
+* Payment is processed and confirmed.
+* The system deducts purchased quantities from the product inventory.
+* An order confirmation ID is generated for the user.
+* The user’s shopping cart is cleared after successful checkout.
+* The shipping and billing information is stored for the order.
+* The user is notified of the successful purchase.
+
+***Success:***
+
+* Order successfully placed.
 * Order is placed and stored in the database.
 * Buyer receives SMS/email confirmation.
 
@@ -238,7 +283,6 @@ For Admin,
 
 * No order is created.
 * System displays relevant error messages; cart remains unchanged.
-
 
 ---
 
