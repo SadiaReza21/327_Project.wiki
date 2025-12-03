@@ -242,7 +242,7 @@ For Admin,
 
 ---
 
-## $$\text{9. Product Inventory Management}$$
+## $$\text{10. Product Inventory Management}$$
 **Actor:** Seller  
 **Scenario:**  
 1. Seller navigates to inventory section.  
