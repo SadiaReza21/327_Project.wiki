@@ -373,7 +373,7 @@ I also want to archive or remove an existing product from the system.
 
 ---
 
-### 3.1.5 Display Products on Home Page
+### 3.1.5 Display Products on Home Page & View Product Details
 As a buyer, I want the home page to display products clearly and accurately so that I can browse items easily and access product details quickly.
 
 #### Success
@@ -452,21 +452,23 @@ I want to complete the purchase of all the products in a single transaction.
 
 
 ---
-### 3.1.10 Manage Product Inventory (Seller)
-As a seller, I want to manage my product inventory efficiently so that I can keep track of stock levels, update product details, and ensure accurate availability for buyers.
+### 3.1.10 Manage Product Inventory and Archive (Seller)
+
+As a seller, I want to manage my product inventory and archived products efficiently so that I can keep track of available items and control product visibility for buyers.
 
 #### Success
-- The seller can add new products according to their categories.  
-- Each product will have its name, description, price, image, and quantity.  
+- The seller can add new category for products.  
+- Each product will have its name, description, price, image, quantity, and availability status.  
 - The seller can update existing product details if necessary.  
-- When an item is sold, it is automatically deducted from the stock.  
-- Sellers can view a summary dashboard showing total items in stock, low-stock items, and recent sales.  
-- Updates and edits made by the seller are instantly visible to buyers.
+- Products are automatically added or removed from inventory by the system.  
+- Products can be archived by the system when they are no longer available.  
+- Archived products can be restored by the system if needed.  
+- When an item is sold, it is automatically deducted from the stock. 
+- Updates, edits, and inventory changes are instantly reflected for buyers.
 
 #### Failure
-- If required product information is missing, the system alerts the seller to fill in the mandatory fields before saving.  
+- If required product information is missing, the system alerts the seller to fill in mandatory fields before saving.  
 - If the uploaded image does not meet file size, format, or naming rules, the system notifies the seller.  
-
 ---
 
 
