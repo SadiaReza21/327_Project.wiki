@@ -1,7 +1,8 @@
 # Bazar Kori - Extended Use Cases
 
-## $$\text{1. Buyer Signup and Login & System Administrator Login}$$
-**Actor:** Buyer, Admin 
+## $$\text{1. Buyer Signup and Login And System Administrator Login}$$
+**Actor:** Buyer, Admin
+
 **Scenario:**  
 For Buyer,
 1. Buyer navigates to the signup page and enters their name, phone number, email address, and password.  
