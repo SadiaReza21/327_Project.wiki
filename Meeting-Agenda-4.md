@@ -20,4 +20,5 @@
 
 
 
-<img width="650" height="900" alt="Meeting Agenda - 4" src="https://github.com/user-attachments/assets/7cbeeca8-78a7-4266-88ad-dab58d323eba" />
+
+<img width="650" height="900" alt="Meeting Agenda - 4" src="https://github.com/user-attachments/assets/206c31d7-4509-4653-8b1b-08bc4dcd50d8" />
