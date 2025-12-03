@@ -1,8 +1,9 @@
 # Bazar Kori - Extended Use Cases
 
-## $$\text{1. Buyer Signup and Login}$$
-**Actor:** Buyer  
+## $$\text{1. Buyer Signup and Login & System Administrator Login}$$
+**Actor:** Buyer, Admin 
 **Scenario:**  
+For Buyer,
 1. Buyer navigates to the signup page and enters their name, phone number, email address, and password.  
 2. The system validates the email format (must contain '@' and a valid domain) and enforces password rules (at least 8 characters including a special symbol).  
 3. Upon successful validation, the system checks if the email is unique in the database.  
@@ -10,6 +11,12 @@
 5. For login, the buyer navigates to the login page and enters their email and password.  
 6. The system verifies the credentials against the database.  
 7. Upon successful verification, the system grants access to the buyer's dashboard or home page.  
+
+For Admin,
+1. Admin enters email/username and password.  
+2. System verifies credentials in the database.  
+3. On success, redirects to the admin dashboard and displays “Login successful. Welcome back!”  
+
 
 **Exception:**  
 - Any required field blank: “All fields are required.”  
@@ -20,42 +27,29 @@
 - Database connection failure.
 
 **Preconditions:**  
+For Buyer,
 - Network connectivity and compatible device/browser.  
 - Database is available.  
 - Signup: No existing account with the buyer's email.  
-- Login: Existing buyer account must be present.  
+- Login: Existing buyer account must be present. 
 
-**Postconditions:**  
-- **Success:** Account created or login successful, redirected to dashboard.  
-- **Failure:** Validation errors shown; no session created.  
-
----
-
-## $$\text{2. System Administrator Login}$$
-**Actor:** System Administrator  
-**Scenario:**  
-1. Admin enters email/username and password.  
-2. System verifies credentials in the database.  
-3. On success, redirects to the admin dashboard and displays “Login successful. Welcome back!”  
-
-**Exception:**  
-- Empty fields: “Username and password are required.”  
-- Invalid credentials: “Invalid username or password.”  
-- Non-existent user: “Unauthorized access. Contact the system administrator.” 
-- Database connection failure. 
-
-**Preconditions:**  
+For Admin,
 - Admin login page accessible.  
 - Valid credentials pre-registered.  
 - Internet connection and compatible device required.  
 
 **Postconditions:**  
+For Buyer,
+- **Success:** Account created or login successful, redirected to dashboard.  
+- **Failure:** Validation errors shown; no session created.  
+
+For Admin,
 - **Success:** Admin authenticated, full dashboard access granted, login logged.  
-- **Failure:** No session; login page remains, attempt logged.  
+- **Failure:** No session; login page remains, attempt logged. 
 
 ---
 
-## $$\text{3. Profile Management of Buyer}$$
+## $$\text{2. Profile Management of Buyer}$$
 **Actor:** Authenticated Buyer  
 **Scenario:**  
 1. Buyer navigates to profile page and views current details.  
@@ -83,7 +77,7 @@
 
 ---
 
-## $$\text{4. Product Listing}$$
+## $$\text{3. Product Listing}$$
 **Actor:** Administrator  
 **Scenario:**  
 1. Admin clicks “Add Product” on dashboard.  
@@ -105,7 +99,7 @@
 
 ---
 
-## $$\text{5. Update and Delete Product}$$
+## $$\text{4. Update and Delete Product}$$
 **Actor:** Administrator  
 **Scenario:**  
 1. Admin clicks edit icon on product card.  
@@ -126,7 +120,7 @@
 
 ---
 
-## $$\text{6. Display Products on Home Page}$$
+## $$\text{5. Display Products on Home Page}$$
 **Actor:** Buyer  
 **Scenario:**  
 1. Buyer opens home page.  
@@ -150,7 +144,7 @@
 
 ---
 
-## $$\text{7. Search Products by Name and Category}$$
+## $$\text{6. Search Products by Name and Category}$$
 **Actor:** Buyer  
 **Scenario:**  
 1. Buyer navigates to Search bar.  
@@ -174,7 +168,7 @@
 
 ---
 
-## $$\text{8. Filter Product}$$
+## $$\text{7. Filter Product}$$
 **Actor:** Buyer  
 **Scenario:**  
 1. Buyer clicks hamburger icon.  
@@ -193,7 +187,7 @@
 
 ---
 
-## $$\text{9.Add Product to Shopping Cart and Checkout}$$
+## $$\text{8.Add Product to Shopping Cart and Checkout}$$
 **Actor:** Buyer
 
 
@@ -247,7 +241,7 @@
 
 ---
 
-## $$\text{10. Product Inventory Management}$$
+## $$\text{9. Product Inventory Management}$$
 **Actor:** Seller  
 **Scenario:**  
 1. Seller navigates to inventory section.  
