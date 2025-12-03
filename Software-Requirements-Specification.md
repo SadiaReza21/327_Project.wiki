@@ -47,8 +47,7 @@ The **Software Requirements Specification (SRS)** is designed for a wide variety
 - **Clients and Investors:** Assess project viability, scalability, and business potential.  
 - **End Users (Customers):** Use the platform to browse, buy, and manage grocery items.  
 - **Sellers/Administrators:** Manage product listings, stocks, and order fulfillment via the seller interface.  
-- **Delivery Agents:** Handle assigned deliveries, update order statuses, and finalize deliveries.  
-- **External Stakeholders (Payment/Logistics Partners):** Provide third-party integrations for seamless ecosystem interoperability.  
+
 
 Conforming to each audience’s specific requirements, this SRS creates a **common ground among all stakeholders**, enabling efficient cooperation throughout the system’s development and deployment lifecycle.
 
@@ -63,38 +62,28 @@ Operate and manage all aspects such as user accounts, product listings, roles, a
 They also act as sellers where sales, inventory, and pricing are managed via the admin dashboard.  
 There are two user types — **Admin** and **Customer** (no separate seller login).
 
-### 1.3.2 Business Analysts (BAs)
-Use analytics dashboards to explore sales data, customer behavior, and market trends.  
-They gather feedback and propose system improvements to maintain competitiveness and user satisfaction.
-
-### 1.3.3 Project Managers (PMs)
+### 1.3.2 Project Managers (PMs)
 Ensure development aligns with user requirements and deadlines.  
 They liaise with clients, developers, and stakeholders to coordinate deliverables and schedules.
 
-### 1.3.4 Developers
+### 1.3.3 Developers
 Responsible for coding and maintaining the system using **Python FastAPI**.  
 They integrate services like payments and delivery tracking, and manage deployments for reliability.
 
-### 1.3.5 QA/QC Engineers
+### 1.3.4 QA/QC Engineers
 Perform **functional, performance, and security testing** to maintain quality.  
 They record and address bugs, ensuring uniform reliability across all releases.
 
-### 1.3.6 End Users (Buyers and Admins/Sellers)
+### 1.3.5 End Users (Buyers and Admins/Sellers)
 - **Buyers:** Register, shop, manage carts, pay securely, save addresses, and leave reviews.  
   Premium buyers enjoy free shipping through a subscription.  
 - **Admins/Sellers:** Manage listings, pricing, stock, checkout analytics, and purchase history.
 
-### 1.3.7 Key Stakeholders (Leadership, Sales, Marketing)
-Use system-generated reports and analytics for **strategic planning and growth tracking**.  
-Although external marketing tools are not integrated, in-system analytics provide valuable business insight.
-
-### 1.3.8 Test Engineers
+### 1.3.6 Test Engineers
 Collaborate with QA/QC teams to perform **load, stress, and end-to-end testing**.  
 Ensure that the platform can handle real-world user demands before deployment.
 
-### 1.3.9 Investors / Sponsors
-Provide funding and track project progress through financial, usage, and ROI reports.  
-Although they lack live dashboards, they receive periodic comprehensive summaries and updates.  
+
 
 ---
 
@@ -114,12 +103,10 @@ The key goal is to build a **dependable, scalable grocery platform** ensuring us
 #### Key Benefits:
 - Convenient, time-saving online shopping.  
 - Categorized product browsing with search and filtering.  
-- Secure payment and order tracking.  
 - Reliable user authentication.  
 - Efficient inventory management.  
 - Reduced manual errors.  
-- Enhanced customer feedback system.  
-- Data-driven business insights.
+
 
 ### 1.4.3 Alignment with Corporate Vision
 Supports digital transformation in retail and grocery markets.  
@@ -189,16 +176,12 @@ Our grocery shopping system consists of two major classes: **the Buyer class** a
 ## 2.2 User Needs
 
 ### 2.2.1 Administrator
-- **Product Listing and Management:**  
-  Admins require an easy interface to list, update, and delete products. Features for uploading images and details are necessary.  
+- **Product Listing:**  
+  Admins require an easy interface to list. Features for uploading images and details are necessary.
+- **Product Management:**  
+  Admins require an easy interface to update, archive and delete products. Features for changing images and details are necessary.  
 - **Order Management:**  
-  Admins can cancel or modify orders and update inventory automatically.  
-- **Communication:**  
-  Messaging between sellers and buyers to clarify product details.  
-- **Track Ratings:**  
-  Ability to view and evaluate buyer ratings for quality assessment.  
-- **Manage Buyers:**  
-  Admins can monitor buyer accounts, sales data, and restrict fraudulent users.  
+  Admins can update inventory automatically after an order is placed.
 - **Responsiveness:**  
   The platform must be responsive across all device types.  
 
@@ -206,12 +189,8 @@ Our grocery shopping system consists of two major classes: **the Buyer class** a
 - **Explore and Search:**  
   Intuitive interface for browsing categories, searching products by name, and applying filters.  
 - **Order Placement:**  
-  Add products to cart, adjust quantities, and select payment and delivery options. Orders can be updated or canceled within a specific time window.  
-- **Communication:**  
-  Buyers can message sellers for clarification or product inquiries.  
-- **Provide Feedback:**  
-  Buyers can rate and review products and delivery services.  
-- **Responsiveness:**  
+  Add products to cart, adjust quantities, and select payment and delivery options. Orders can be updated or canceled within a specific time window.
+ - **Responsiveness:**  
   Platform must be optimized for desktop, tablet, and mobile screens.  
 
 ### 2.2.3 General User Needs
@@ -379,7 +358,7 @@ As a seller/admin, I want to add new product details such as name, category, des
 
 ### 3.1.4 Update and Delete Product Details
 As a seller, I want to update the information of my published products at any time.  
-I also want to remove an existing product from the system.
+I also want to archive or remove an existing product from the system.
 
 #### Success
 - The update feature allows sellers to view and edit existing information about a product.  
@@ -514,8 +493,7 @@ As a seller, I want to manage my product inventory efficiently so that I can kee
 
 ### 3.2.5 Business Rules
 - **Order Eligibility:** Only verified users with valid delivery addresses can place grocery orders.  
-- **Order Modification Window:** Buyers can revise or cancel orders before shipment to ensure smooth delivery coordination.  
-- **Feedback Submission:** Feedback and ratings can only be submitted by verified buyers who have purchased a product. This feedback is available through seller (admin) dashboards for analytics.  
+- **Order Modification Window:** Buyers can revise or cancel orders before shipment to ensure smooth delivery coordination. 
 - **Product Listing Control:** Only administrators can add, modify, or delete product listings to ensure inventory accuracy and product authenticity.  
 
 ### 3.2.6 Maintainability Requirements
