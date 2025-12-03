@@ -21,4 +21,4 @@
 |Code - Sign Up, Login, Profile Management| SR |  02/12/2025 |
 |Code - Display Product, Manage Product Inventory (Seller) | TM |  02/12/2025 |
 |Code - Search Product, Filter Product| YSE |  02/12/2025 |
-|Code - Add Product to Shopping Cart, Order Product/Checkout (Seller)| FAR |  02/12/2025 |
+|Code - Add Product to Shopping Cart, Checkout (Buyer)| FAR |  02/12/2025 |
