@@ -21,3 +21,5 @@
 |Test - Inventory Management (Seller) | TM |  03/12/2025 |
 |Test - Search Product (Buyer)| YSE |  03/12/2025 |
 |Test - Add Product to Shopping Cart (Buyer)| FAR |  03/12/2025 |
+
+<img width="650" height="900" alt="Meeting Minutes 5 (29 7 x 48 cm) (29 7 x 54 cm)" src="https://github.com/user-attachments/assets/56066e85-320f-4a9b-b49f-845a244a9659" />
