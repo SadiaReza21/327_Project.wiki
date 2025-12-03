@@ -462,7 +462,19 @@ I want to complete purchasing all the products in one transaction.
 
 ---
 ### 3.1.9 Checkout (Buyer)
+As a buyer, I want to proceed with checkout.  
+I want to complete the purchase of all the products in a single transaction.
 
+#### Success
+- During checkout, a summary displays the order list, shipping charges, discounts, and payment options.  
+- After successful checkout, the order is confirmed via email/SMS. 
+- A unique Order ID is created for every checkout.  
+- The order information is stored in the database and is viewable in the order history.
+
+#### Failure
+- If there is any issue with the server, it will show an error message.  
+- If the user proceeds to checkout without adding anything to the cart, a message appears: **“Your cart is empty.”**  
+- If the payment gateway fails or times out, an appropriate error message appears, and the process is halted.  
 
 
 
