@@ -432,18 +432,30 @@ As a buyer, I want the home page to display products clearly and accurately so t
 
 ---
 
-### 3.1.7 Search and Filter Products
-As a buyer, I want to view all products available in the system, search for a specific product by name or parts of the name, and also filter the items by category, price range, etc., to easily find what I need.  
+### 3.1.7 Search Products by name and category
+As a buyer, I want to view all products available in the system, search for a specific product by name or parts of the name by category, price range, etc., to easily find what I need.  
 I want to access all these features without creating a user account to know if my desired product is available.
 
 #### Success
-- On the homepage, all products are shown in a small card format with search and filtering options.  
+- On the homepage, all products are shown in a small card format with a search option.  
 - Products matching the user’s search and filter criteria are displayed.
 
 #### Failure
-- If no products match the user’s search or filter criteria, the system informs the user.  
+- If no products match the user’s search criteria, the system informs the user.  
 - If fetching product information from the database fails, the system displays an error message.
 
+---
+
+### 3.1.8 Filter Products
+As a buyer, I want to filter the items by category, price range, etc., to find what I need easily.  
+
+#### Success
+- On the homepage, all products will also be shown with a filtering option.  
+- Products matching the user’s filter criteria are displayed.
+
+#### Failure
+- If no products match the user’s filter criteria, the system informs the user.  
+- If fetching product information from the database fails, the system displays an error message.
 ---
 
 ### 3.1.8 Add Product to Shopping Cart and Checkout (Buyer)
@@ -466,25 +478,7 @@ I want to complete purchasing all the products in one transaction.
 - If the payment gateway fails or times out, an appropriate error message appears and the process is halted.  
 - In case of network interruption, unsaved cart items will be lost.
 
----
 
-### 3.1.9 Order Placement and Cancellation
-Users can place orders for the desired products that have already been added to the shopping cart.  
-Buyers can also cancel their orders within a reasonable period — before the order is shipped for delivery.
-
-#### Success
-- The system asks the buyer to provide a delivery point using a form for manually inputting the delivery address.  
-  After confirming the given location, the system navigates to the order confirmation page, showing an overview of the order, total cost, and delivery time.  
-- If the buyer cancels an order before it is delivered, a confirmation message is sent to both the buyer and the administrator.  
-  The order status is updated to **“Cancelled”**, and payment/inventory records are adjusted accordingly.
-
-#### Failure
-- If there are no items in the cart, the system displays:  
-  **“No products selected! You may add any items to your cart and continue.”**  
-- If an invalid or incomplete location is provided, the system displays:  
-  **“Please type in the valid location of delivery.”**  
-- If the order has already been placed and shipped, the cancellation request is rejected with:  
-  **“Your order once already dispatched cannot be cancelled.”**
 
 ---
 
