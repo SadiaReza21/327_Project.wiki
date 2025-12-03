@@ -439,23 +439,17 @@ As a buyer, I want to filter the items by category, price range, etc., to find w
 ---
 
 ### 3.1.8 Add Product to Shopping Cart 
-As a buyer, I want to add my desired products to the cart, recheck, filter, and then proceed for checkout.  
-I want to complete purchasing all the products in one transaction.
+As a buyer, I want to add my desired products to the cart, recheck, and filter.  
 
 #### Success
 - User can easily add products to the cart directly from the product listing page or the product details page.  
 - User can add any available products with a single click.  
-- User can update quantities of products before checking out.  
+- User can update the quantities of products before checking out.  
 - User can remove any product they are unsure about before checkout.  
-- During checkout, a summary displays the order list, shipping charges, discounts, and payment options.  
-- After successful checkout, the order is confirmed via email/SMS.  
-- The order information is stored in the database and viewable in the order history.
 
 #### Failure
 - If there is any issue with the server, it will show an error message.  
 - If any item is out of stock, a notification such as **“Stock Out”** or **“Item currently unavailable.”** appears.  
-- If the user proceeds to checkout without adding anything to the cart, a message appears: **“Your cart is empty.”**  
-- If the payment gateway fails or times out, an appropriate error message appears and the process is halted.  
 - In case of network interruption, unsaved cart items will be lost.
 
 
