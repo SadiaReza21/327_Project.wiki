@@ -17,6 +17,7 @@
 - Email exists: “Email already registered. Please log in.”  
 - Empty email/password during login: “Email and password are required.”  
 - Invalid credentials during login: “Incorrect email or password.”  
+- Database connection failure.
 
 **Preconditions:**  
 - Network connectivity and compatible device/browser.  
@@ -40,7 +41,8 @@
 **Exception:**  
 - Empty fields: “Username and password are required.”  
 - Invalid credentials: “Invalid username or password.”  
-- Non-existent user: “Unauthorized access. Contact the system administrator.”  
+- Non-existent user: “Unauthorized access. Contact the system administrator.” 
+- Database connection failure. 
 
 **Preconditions:**  
 - Admin login page accessible.  
@@ -67,6 +69,7 @@
 **Exception:**  
 - Invalid format: “Invalid Format!”  
 - Required field empty: “This field is required.”  
+- Database connection failure.
 
 **Preconditions:**  
 - Buyer logged in with a valid session.  
