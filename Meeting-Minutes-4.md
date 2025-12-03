@@ -22,3 +22,5 @@
 |Code - Display Product, Manage Product Inventory (Seller) | TM |  02/12/2025 |
 |Code - Search Product, Filter Product| YSE |  02/12/2025 |
 |Code - Add Product to Shopping Cart, Checkout (Buyer)| FAR |  02/12/2025 |
+
+<img width="650" height="900" alt="Meeting Minutes 4 (29 7 x 48 cm) (29 7 x 54 cm)" src="https://github.com/user-attachments/assets/4d51132d-10c8-431a-a0f2-c77ec112700b" />
