@@ -22,4 +22,5 @@
 |SDS- Extended use case| FP, TM, SR, YSE, FAR | 04/11/2025 |
 
 
-<img width="650" height="900" alt="Meeting Minutes 3" src="https://github.com/user-attachments/assets/abf6ce4c-4cd4-47c9-92c4-e225f56d810e" />
+
+<img width="650" height="900" alt="Meeting Minutes 3" src="https://github.com/user-attachments/assets/cbccd0b0-3f90-4a46-9be6-069167043c5b" />
