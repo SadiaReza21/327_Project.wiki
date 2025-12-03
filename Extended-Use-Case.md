@@ -121,17 +121,16 @@ For Admin,
 
 ---
 
-## $$\text{5. Display Products on Home Page}$$
+## $$\text{5. Display Products on Home Page and View Product Details}$$
 **Actor:** Buyer  
 **Scenario:**  
 1. Buyer opens home page.  
 2. System fetches and displays products (name, price, image, category).  
-3. Products organized by sections, trending, low-stock highlighted.  
+3. Only available products are shown.
 4. Buyer clicks product for details.  
 
 **Exception:**  
-- Missing product information: Product not displayed.  
-- Empty category: “No products available.”  
+- Out of Stok Product: Product not displayed.   
 - Data fetch error: “Unable to load products. Please try again later.”  
 
 **Preconditions:**  
@@ -288,24 +287,24 @@ For Admin,
 
 ## $$\text{10. Product Inventory Management}$$
 **Actor:** Seller  
-**Scenario:**  
-1. Seller navigates to inventory section.  
-2. Adds product with details.  
-3. System validates input and saves product.  
-4. Seller updates products; stock auto-updates after sale.  
-5. Inventory dashboard shows stock, low-stock alerts, recent sales.  
 
-**Exception:**  
-- Missing information: “Please complete all required fields.”  
-- Invalid image: Error prompt.  
-- Active orders: “Cannot delete/update product with active orders.”  
+**Scenario:**  
+1. Seller navigates to dashboard section to view products.  
+2. System automatically adds new products to inventory when they are created.  
+3. Inventory updates are handled automatically:  
+   - Stock decreases after a sale.  
+   - Products are archived when unavailable.  
+4. Seller can update product details (name, description, price, image), while stock and archive status remain system-controlled.  
+
+**Exception:**    
+- Invalid image: Error prompt.    
 - Technical error: Changes stored until sync succeeds.  
 
 **Preconditions:**  
 - Seller logged in.  
-- Inventory section accessible.  
+- Dashboard section accessible.  
 - Products exist in database.  
 
 **Postconditions:**  
-- **Success:** Inventory updated, stock accurate.  
-- **Failure:** No changes applied; original inventory retained.  
+- **Success:** Inventory and archived statuses updated automatically; stock levels and availability accurate.  
+- **Failure:** No changes applied; original inventory and archive statuses retained.
